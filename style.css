@@ -1,0 +1,133 @@
+/* === GENERAL THEME === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #111;
+  background: url('assets/bg-pattern.png') center/cover no-repeat fixed;
+}
+
+/* === HEADER === */
+header {
+  background: linear-gradient(to bottom left, #000, #bfa14a);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo img {
+  max-width: 180px;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+nav {
+  margin-top: 10px;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+nav a:hover, nav a.active {
+  color: #bfa14a;
+}
+
+/* === GALLERY === */
+.gallery-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 40px;
+  padding: 50px;
+  justify-content: flex-start;
+  scroll-behavior: smooth;
+}
+
+.art-piece {
+  flex: 0 0 300px;
+  text-align: center;
+  scroll-snap-align: center;
+}
+.art-piece img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  transition: transform 0.4s;
+}
+.art-piece img:hover {
+  transform: scale(1.03);
+}
+.art-piece p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* === QUOTE === */
+.quote {
+  text-align: center;
+  padding: 40px 20px;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+/* === FOOTER === */
+footer {
+  background: linear-gradient(to top right, #000, #bfa14a);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+footer .socials img {
+  width: 28px;
+  margin: 0 10px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+footer .socials img:hover {
+  transform: scale(1.2);
+}
+footer a {
+  color: #bfa14a;
+  text-decoration: none;
+}
+
+/* === PLACEHOLDER / VISUALIZER === */
+.placeholder, .visualizer {
+  text-align: center;
+  padding: 60px 20px;
+}
+textarea {
+  width: 80%;
+  height: 150px;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-family: monospace;
+  margin: 20px 0;
+}
+button {
+  background: #bfa14a;
+  border: none;
+  padding: 10px 25px;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #000;
+}
+canvas {
+  display: block;
+  margin: 30px auto;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+}

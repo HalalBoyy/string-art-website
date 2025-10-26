@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualize Sequence | HalalClub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="assets/logo.png" alt="HalalClub Logo">
+    </div>
+    <nav>
+      <a href="index.html">Gallery</a>
+      <a href="generate-sequence.html">Generate Sequence</a>
+      <a href="visualize-sequence.html" class="active">Visualize Sequence</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="visualizer">
+      <h1>Visualize Your String Art</h1>
+      <p>Upload your sequence file (.txt) or paste your nail numbers below.</p>
+
+      <textarea id="sequenceInput" placeholder="0 → 57&#10;57 → 42&#10;42 → 26&#10;..."></textarea>
+      <button id="drawBtn">Draw</button>
+
+      <canvas id="artCanvas" width="600" height="600"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 HalalClub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
